@@ -49,7 +49,22 @@ public class ChamadoJpaEntity {
 
     protected ChamadoJpaEntity() {
     }
-
+    public ChamadoJpaEntity(Long id, String titulo, String descricao, Prioridade prioridade,
+                            StatusChamado status, Long solicitanteId, Long responsavelId,
+                            LocalDateTime abertoEm, LocalDateTime prazoSla,
+                            LocalDateTime resolvidoEm, Long versao) {
+        this.id = id;
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.prioridade = prioridade;
+        this.status = status;
+        this.solicitanteId = solicitanteId;
+        this.responsavelId = responsavelId;
+        this.abertoEm = abertoEm;
+        this.prazoSla = prazoSla;
+        this.resolvidoEm = resolvidoEm;
+        this.versao = versao;
+    }
     public Long getId() { return id; }
     public String getTitulo() { return titulo; }
     public String getDescricao() { return descricao; }
@@ -61,4 +76,5 @@ public class ChamadoJpaEntity {
     public LocalDateTime getPrazoSla() { return prazoSla; }
     public LocalDateTime getResolvidoEm() { return resolvidoEm; }
     public Long getVersao() { return versao; }
+
 }
